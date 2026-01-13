@@ -1,0 +1,38 @@
+{
+  "name": "tender-cfj-ui",
+  "version": "1.0.0",
+  "main": "dist/ui.cjs.js",
+  "module": "dist/ui.es.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "pnpm run build:vite && pnpm run build:dts",
+    "build:vite": "vite build",
+    "build:dts": "rollup -c rollup.config.dts.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@microsoft/api-extractor": "^8.0.0",
+    "@types/node": "^25.0.6",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react-swc": "^4.2.2",
+    "rollup": "^4.55.1",
+    "rollup-plugin-dts": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tender-cfj-ui": "^1.0.0"
+  }
+}
